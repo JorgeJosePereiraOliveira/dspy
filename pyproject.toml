@@ -53,7 +53,7 @@ dev = [
     "ruff>=0.3.0",
     "pre-commit>=3.7.0",
     "pillow>=10.1.0",
-    "datamodel_code_generator>=0.26.3",
+    "datamodel_code_generator>=0.81.0",
     "build>=1.0.3",
     "litellm>=1.64.0; sys_platform == 'win32' or python_version == '3.14'",
     "litellm[proxy]>=1.64.0; sys_platform != 'win32' and python_version < '3.14'",  # Remove 3.14 condition once uvloop supports
